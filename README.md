@@ -14,6 +14,8 @@ i get mad, upset and stressed out very easily nowadays, plss iwec
 
 \that one guy who made the gnb area, hellooo ≽^•⩊•^≼
 
+im barely online on ponytown now im sorry
+
 ══════════════════════════════════
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=315mlshbpx72m2hp67w6niqg3bnm&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&bar_color=53b14f&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
