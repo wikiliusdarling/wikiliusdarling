@@ -14,7 +14,7 @@ i get mad, upset and stressed out very easily nowadays, plss iwec
 
 \that one guy who made the gnb area, hellooo ≽^•⩊•^≼
 
-im barely online on ponytown now im sorry
+i will give a cute readme sooner I SWEAR
 
 ══════════════════════════════════
 
