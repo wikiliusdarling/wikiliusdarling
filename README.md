@@ -52,6 +52,17 @@ ${\textsf{\color{#86242e} wikilius yume/gachikoi ♡ - semisharing }}$
   </div>
 </details>
 
+<div align="left">
+<details>
+  <summary>$$\color{#85313c}\text{ponytown rewards}$$</summary>
+  <br>
+
+##### [ponytownyumeshippers](https://github.com/ponytownyumeshippers) , [ship-town](https://github.com/ship-town) , [ponytown-yumes](https://github.com/ponytown-yumes) , [fans-town](https://github.com/fans-town) , [pt-loveforfictional](https://github.com/pt-loveforfictional) , [ponytowns-rewards](https://github.com/Ponytowns-rewards) , [kaotown](https://github.com/kaotown)</p>
+
+</details>
+</div>
+
+
 <p align="left">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=315mlshbpx72m2hp67w6niqg3bnm&redirect=true">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=315mlshbpx72m2hp67w6niqg3bnm&cover_image=true&theme=novatorem&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=a54545&bar_color_cover=true">
