@@ -37,22 +37,7 @@ ${\textsf{\color{#86242e} wikilius yume/gachikoi ♡ - semisharing }}$
 
   Underlined words are clickable
 
-<details closed>
-<summary>$${\color{#85313c}\textsf{extended}}$$ </summary>
-    <p> c + h are highly appreciated and encouraged! id appreciate it if you ever sat with me before ^_^ </p>
-    <p> I dont mind being covered at all, even if its a long period of time. </p>
-    <p> I do have alot of signature spots for i and myself, usually by the bakery or below the spawn's lightpost. </p>
-    <p> im always up to communication! except its that i am really bad at interacting and tend to ignore people alot.. i may not text first because of how anxious i was . i tend to leave whispers on seen often. no this doesnt mean i hate you, im just tired to reply back . i genuinely dont care if you copied one of my ponies, as long as you credit me or no credits ok, but please ask first before taking an inspo from my ocs.. </p>
-    <p> almost every jokes are okay with me, its impossible to make me uncomfortable LOL . come be my friend! im not scary, and i would LOVE to meet other people with the same humor as me </p>
-    <p> i dont mind ships towards my skins at all, feel free to sit with me! ( excluding darkship ;-; ) </p>
-    <p> i unfriend people who are offline over 250+ days </p>
-    <p> if i ever follow you on here, i just really want to be friends with you, please don't think anything else of it... </p>
-    <p> ════════════════════════════════════════════════════════════════════════  </p>
-    <img src="https://files.catbox.moe/cbto77.png" alt="wintersnow" align="right" width="1100">
-  </div>
-</details>
-
-<div align="left">
+  <div align="left">
 <details>
   <summary>$$\color{#85313c}\text{ponytown rewards}$$</summary>
   <br>
@@ -62,6 +47,21 @@ ${\textsf{\color{#86242e} wikilius yume/gachikoi ♡ - semisharing }}$
 </details>
 </div>
 
+<details closed>
+<summary>$${\color{#85313c}\textsf{extended}}$$ </summary>
+    <p> c + h are highly appreciated and encouraged! id appreciate it if you ever sat with me before ^_^ </p>
+    <p> I dont mind being covered at all, even if its a long period of time. </p>
+    <p> I do have alot of signature spots for i and myself, usually by the bakery or below the spawn's lightpost. </p>
+    <p> not really online in the game often, i get disconnect from inactivity alot because i usually focus on roblox 24/7 and im so tired to actually log back in, or maybe offline just because someone stole my spot LOL  </p>
+    <p> im always up to communication! except its that i am really bad at interacting and tend to ignore people alot.. i may not text first because of how anxious i was . i tend to leave whispers on seen often. no this doesnt mean i hate you, im just tired to reply back . i genuinely dont care if you copied one of my ponies, as long as you credit me or no credits ok, but please ask first before taking an inspo from my ocs.. </p>
+    <p> almost every jokes are okay with me, its impossible to make me uncomfortable LOL . come be my friend! im not scary, and i would LOVE to meet other people with the same humor as me </p>
+    <p> i dont mind ships towards my skins at all, feel free to sit with me! ( excluding darkship ;-; ) </p>
+    <p> i unfriend people who are offline over 250+ days </p>
+    <p> if i ever follow you on here, i just really want to be friends with you, please don't think anything else of it... </p>
+    <p> ════════════════════════════════════════════════════════════════════════  </p>
+    <img src="https://files.catbox.moe/cbto77.png" alt="wintersnow" align="right" width="1100">
+  </div>
+</details>
 
 <p align="left">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=315mlshbpx72m2hp67w6niqg3bnm&redirect=true">
